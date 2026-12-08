@@ -1,0 +1,3 @@
+[env]
+# Link against the prebuilt Z3 release (provides libz3.lib)
+Z3_LIBRARY_PATH_OVERRIDE = "D:/dev/z3/z3-4.15.4-x64-win/bin"
