@@ -1,8 +1,8 @@
 mod util;
-mod day7 {
-    pub mod day7;
+mod day9 {
+    pub mod day9;
 }
 
 fn main() {
-    day7::day7::part2();
+    day9::day9::part1();
 }
