@@ -3,6 +3,7 @@
 use std::fs;
 use std::io::{BufRead, BufReader};
 
+#[derive(Clone)]
 pub struct Grid {
     data: Vec<Vec<char>>
 }
@@ -42,6 +43,10 @@ impl Grid {
 
     pub fn height(&self) -> usize {
         return self.data.len();
+    }
+
+    pub fn contains(&self, c: char) -> bool {
+        return self.data.iter().any(|row| row.contains(&c));
     }
 
     pub fn print(&self) {
